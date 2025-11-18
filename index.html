@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>الملكة OPHELIA — الملف الشخصي المثير</title>
+  <style>
+    :root {
+      --accent: #8b1e8f;
+      --accent-dark: #5a0f5e;
+      --accent-light: #c44fc9;
+      --muted: #f8f4f9;
+      --shadow: rgba(27, 27, 27, 0.15);
+      --text-dark: #1a1a1a;
+      --text-light: #f0f0f0;
+    }
+    
+    * {
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+      background: linear-gradient(135deg, #1a0a1e 0%, #2d0f32 100%);
+      color: var(--text-light);
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    
+    header {
+      background: linear-gradient(90deg, var(--accent-dark), var(--accent));
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    header::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="rgba(255,255,255,0.05)"/></svg>');
+      background-size: cover;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    
+    .hero-section {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 30px;
+      align-items: start;
+      margin-bottom: 40px;
+    }
+    
+    .avatar-section {
+      position: relative;
+    }
+    
+    .avatar {
+      width: 100%;
+      height: 400px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      border: 3px solid var(--accent-light);
+      position: relative;
+    }
+    
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+    
+    .avatar:hover img {
+      transform: scale(1.05);
+    }
+    
+    .avatar-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+      padding: 20px;
+      color: white;
+    }
+    
+    h1 {
+      margin: 0 0 10px;
+      font-size: 36px;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+      background: linear-gradient(to right, #fff, #e6a8e8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    
+    .meta {
+      color: #e6a8e8;
+      opacity: 0.9;
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+    
+    .card {
+      background: rgba(40, 20, 45, 0.7);
+      backdrop-filter: blur(10px);
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      margin-top: 25px;
+      border: 1px solid rgba(139, 30, 143, 0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+    }
+    
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+    
+    .badge {
+      display: inline-block;
+      padding: 8px 15px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: white;
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+    
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+    
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: all 0.4s ease;
+      cursor: pointer;
+      border: 2px solid transparent;
+    }
+    
+    .gallery img:hover {
+      transform: scale(1.08);
+      filter: brightness(1.2) contrast(1.1);
+      border-color: var(--accent-light);
+      box-shadow: 0 5px 15px rgba(139, 30, 143, 0.5);
+    }
+    
+    .section-title {
+      font-size: 24px;
+      margin-bottom: 15px;
+      color: var(--accent-light);
+      border-bottom: 2px solid rgba(139, 30, 143, 0.5);
+      padding-bottom: 10px;
+      position: relative;
+    }
+    
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      right: 0;
+      width: 50px;
+      height: 2px;
+      background: var(--accent-light);
+    }
+    
+    .bio p {
+      line-height: 1.7;
+      margin-bottom: 15px;
+    }
+    
+    footer {
+      max-width: 1200px;
+      margin: 40px auto 20px;
+      padding: 20px;
+      text-align: center;
+      color: #aaa;
+      font-size: 14px;
+      border-top: 1px solid rgba(139, 30, 143, 0.3);
+    }
+    
+    ul {
+      padding-right: 20px;
+    }
+    
+    li {
+      margin-bottom: 12px;
+      position: relative;
+      padding-right: 10px;
+    }
+    
+    li:before {
+      content: "♛";
+      color: var(--accent-light);
+      font-weight: bold;
+      display: inline-block;
+      width: 1em;
+      margin-left: 8px;
+    }
+    
+    .personality-traits {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+    }
+    
+    .trait {
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: white;
+      padding: 8px 15px;
+      border-radius: 20px;
+      font-size: 14px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+    }
+    
+    .theme-toggle {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 14px;
+      z-index: 100;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+      transition: all 0.3s ease;
+    }
+    
+    .theme-toggle:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    }
+    
+    .nav-tabs {
+      display: flex;
+      justify-content: center;
+      margin: 30px 0;
+      gap: 5px;
+    }
+    
+    .nav-tab {
+      padding: 12px 25px;
+      background: rgba(40, 20, 45, 0.7);
+      color: #ccc;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-weight: bold;
+    }
+    
+    .nav-tab.active {
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: white;
+      box-shadow: 0 5px 15px rgba(139, 30, 143, 0.4);
+    }
+    
+    .nav-tab:hover:not(.active) {
+      background: rgba(60, 30, 65, 0.7);
+      color: white;
+    }
+    
+    .tab-content {
+      display: none;
+      animation: fadeIn 0.5s ease;
+    }
+    
+    .tab-content.active {
+      display: block;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .music-player {
+      background: rgba(30, 15, 35, 0.8);
+      border-radius: 15px;
+      padding: 20px;
+      margin-top: 20px;
+    }
+    
+    .playlist {
+      margin-top: 20px;
+    }
+    
+    .playlist-item {
+      display: flex;
+      align-items: center;
+      padding: 12px 15px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      background: rgba(50, 25, 55, 0.6);
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    
+    .playlist-item:hover {
+      background: rgba(70, 35, 75, 0.8);
+      transform: translateX(-5px);
+    }
+    
+    .playlist-item.active {
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+    }
+    
+    .playlist-item img {
+      width: 50px;
+      height: 50px;
+      border-radius: 8px;
+      margin-left: 15px;
+    }
+    
+    .video-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    
+    .video-item {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    
+    .video-item:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 25px rgba(139, 30, 143, 0.4);
+    }
+    
+    .video-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+    }
+    
+    .video-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+      padding: 15px;
+      color: white;
+    }
+    
+    .play-button {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 60px;
+      height: 60px;
+      background: rgba(139, 30, 143, 0.8);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      opacity: 0;
+      transition: all 0.3s ease;
+    }
+    
+    .video-item:hover .play-button {
+      opacity: 1;
+    }
+    
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.9);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .modal-content {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+    
+    .modal-content img, .modal-content video {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    
+    .close-modal {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      color: white;
+      font-size: 30px;
+      cursor: pointer;
+      z-index: 1001;
+    }
+    
+    @media (max-width: 768px) {
+      .hero-section {
+        grid-template-columns: 1fr;
+      }
+      
+      .avatar {
+        height: 300px;
+      }
+      
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+      
+      .nav-tabs {
+        flex-wrap: wrap;
+      }
+      
+      .theme-toggle {
+        position: relative;
+        top: auto;
+        left: auto;
+        margin-bottom: 15px;
+      }
+      
+      h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <button class="theme-toggle" onclick="toggleTheme()">تبديل الوضع الليلي</button>
+  
+  <header>
+    <div class="container">
+      <h1>الملكة OPHELIA</h1>
+      <div class="meta">طبيبة وطالبة طب — تعمل في مستشفى مترف — شخصية جذابة ومعقّدة</div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="nav-tabs">
+      <button class="nav-tab active" data-tab="intro">التعريف</button>
+      <button class="nav-tab" data-tab="gallery">معرض الصور</button>
+      <button class="nav-tab" data-tab="music">الموسيقى</button>
+      <button class="nav-tab" data-tab="videos">الفيديو</button>
+    </div>
+
+    <!-- قسم التعريف -->
+    <section id="intro" class="tab-content active">
+      <div class="hero-section">
+        <div class="avatar-section">
+          <div class="avatar">
+            <img src="https://ik.imagekit.io/storybird/images/5f69c6b7-1ec0-4ca0-9058-c1a8c0130b6c/0_48076447.png?tr=q-80" alt="صورة الملكة OPHELIA">
+            <div class="avatar-overlay">
+              <h2>الملكة OPHELIA</h2>
+              <p>الجمال الذي يخفي قسوة لا ترحم</p>
+            </div>
+          </div>
+        </div>
+        
+        <div>
+          <div class="card">
+            <h3 class="section-title">لمحة سريعة</h3>
+            <div class="grid-3" style="margin-top:15px">
+              <div><span class="badge">المهنة</span><div>طبيبة / طالبة طب</div></div>
+              <div><span class="badge">المكان</span><div>مستشفى المدينة الملكي</div></div>
+              <div><span class="badge">الطباع</span><div>جذابة · نرجسية · حادة روح الدعابة</div></div>
+            </div>
+            
+            <div class="personality-traits">
+              <span class="trait">سادية خفيفة</span>
+              <span class="trait">مهووسة بالسيطرة</span>
+              <span class="trait">بارعة في التلاعب النفسي</span>
+              <span class="trait">ماهرة في التعذيب النفسي</span>
+              <span class="trait">جاذبية قاتلة</span>
+              <span class="trait">ثقة لا تُقهَر</span>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:20px">
+            <h3 class="section-title">السيرة</h3>
+            <div class="bio">
+              <p>الملكة OPHELIA هي شخصية مركبة: تدرس الطب وتعمل في المستشفى، تتميّز بجمال يخطف الأنفاس وثقة عالية بالنفس. عقلها حادّ، وصراحتها لاذعة حين يتطلب الأمر. تحب السيطرة على المواقف وتستمتع بإطلاق المقالب القاسية على دوائرها المقربة — وهو جانب من شخصيتها يُمكن فهمه على أنه ميول سادية خفيفة ضمن إطار أدبي/درامي.</p>
+              <p>بالرغم من ازدواجية طباعها، تظلّ OPHELIA طبيبة كفؤة وملتزمة بواجباتها المهنية، وتُخفي خلف زهوها جانبًا دقيقًا من الحرفية والحنكة.</p>
+              <p>تمتلك OPHELIA جانبًا مظلمًا في شخصيتها، حيث تستمتع بمشاعر القوة والسيطرة على الآخرين. تستخدم مهاراتها الطبية والنفسية في بعض الأحيان للتلاعب بالمرضى والزملاء على حد سواء، مستمتعةً بمعاناتهم النفسية والإحباط الذي تسببه لهم.</p>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:20px">
+            <h3 class="section-title">اقتباسات</h3>
+            <ul>
+              <li>I Swore My Loyalty To Me, Myself And I</li>
+              <li>Putting Someone First Only Works When ur On Their Top 5</li>
+              <li>"الجمال سيف ذو حدين — وأنا وحدي أقرّر كيف أستخدمه."</li>
+              <li>"الطب دقّة، والسيطرة فنّ — لا تخلط بين الاثنين."</li>
+              <li>"أعظم متعة لي هي مشاهدة الآخرين وهم يكافحون من أجل نيل رضائي."</li>
+              <li>"الألم يفضح الحقيقة التي تختبئ خلف الأقنعة."</li>
+              <li>"لا شيء يمنحني شعورًا بالحيوية أكثر من تحطيم كبرياء شخص مغرور."</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم الصور -->
+    <section id="gallery" class="tab-content">
+      <div class="card">
+        <h3 class="section-title">معرض الصور السادية</h3>
+        <div class="gallery">
+          <img src="https://imgcdn.stablediffusionweb.com/2025/1/29/8fddcba7-258e-4539-8590-ec83f90fa8d9.jpg" alt="الملكة OPHELIA بنظرة سادية">
+          <img src="https://imgcdn.stablediffusionweb.com/2025/11/15/2c55a730-6ea5-423f-a216-1ea2bb256e81.jpg" alt="OPHELIA تستمتع بالسيطرة">
+          <img src="https://imgcdn.stablediffusionweb.com/2025/11/17/46ae73d6-5cff-41d3-afc6-966f62de2ea0.jpg" alt="الملكة في موقف مهيمن">
+          <img src="https://imgcdn.stablediffusionweb.com/2025/2/23/45498dbe-1b1b-4db1-bf81-0b56d1ef7a35.jpg" alt="OPHELIA تظهر جانبها المظلم">
+          <img src="https://imgcdn.stablediffusionweb.com/2025/11/17/49b7339f-b714-4edf-949a-ab1ec441414b.jpg" alt="نظرة سادية من OPHELIA">
+          <img src="https://ic-vt-nss.xhcdn.com/a/NDgwMTExMTQ4ZGRkYzE4YjU1YjU1MjlhNWVmNmE3OWU/s(w:1280,h:720),webp/024/492/041/1280x720.17121980.jpg" alt="الملكة في لحظة سادية">
+          <img src="https://images.unsplash.com/photo-1594637376368-7b5c73a6edcc?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="صورة إثارة 1">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="صورة إثارة 2">
+        </div>
+        <p style="font-size:14px;color:#aaa;margin-top:15px">ملاحظة: الصور تعكس الجانب السادي من شخصية OPHELIA ضمن إطار درامي وأدبي.</p>
+      </div>
+    </section>
+
+    <!-- قسم الموسيقى -->
+    <section id="music" class="tab-content">
+      <div class="card">
+        <h3 class="section-title">الموسيقى المفضلة</h3>
+        <p>استمع إلى الموسيقى التي تعكس شخصية OPHELIA المعقدة والجذابة:</p>
+        
+        <div class="music-player">
+          <div class="playlist">
+            <div class="playlist-item active">
+              <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=60" alt="أغنية 1">
+              <div>
+                <div>Control - Halsey</div>
+                <div style="font-size:12px;color:#ccc">موسيقى تعكس السيطرة والهيمنة</div>
+              </div>
+            </div>
+            <div class="playlist-item">
+              <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=60" alt="أغنية 2">
+              <div>
+                <div>God is a woman - Ariana Grande</div>
+                <div style="font-size:12px;color:#ccc">تمجيد الأنوثة والقوة</div>
+              </div>
+            </div>
+            <div class="playlist-item">
+              <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=60" alt="أغنية 3">
+              <div>
+                <div>Bad Guy - Billie Eilish</div>
+                <div style="font-size:12px;color:#ccc">الشخصية المظلمة والجذابة</div>
+              </div>
+            </div>
+            <div class="playlist-item">
+              <img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=60" alt="أغنية 4">
+              <div>
+                <div>Seven Devils - Florence + The Machine</div>
+                <div style="font-size:12px;color:#ccc">الجانب المظلم والشرير</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم الفيديو -->
+    <section id="videos" class="tab-content">
+      <div class="card">
+        <h3 class="section-title">مقاطع الفيديو</h3>
+        <p>مقاطع تعبر عن شخصية OPHELIA المعقدة والمثيرة:</p>
+        
+        <div class="video-gallery">
+          <div class="video-item">
+            <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="فيديو 1">
+            <div class="play-button">▶</div>
+            <div class="video-overlay">
+              <div>لحظات السيطرة</div>
+              <div style="font-size:12px">مشاهد تعبر عن هيمنة OPHELIA</div>
+            </div>
+          </div>
+          <div class="video-item">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="فيديو 2">
+            <div class="play-button">▶</div>
+            <div class="video-overlay">
+              <div>الجانب المظلم</div>
+              <div style="font-size:12px">كشف النقاب عن شخصيتها الحقيقية</div>
+            </div>
+          </div>
+          <div class="video-item">
+            <img src="https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="فيديو 3">
+            <div class="play-button">▶</div>
+            <div class="video-overlay">
+              <div>فن الإغراء</div>
+              <div style="font-size:12px">استخدام الجمال كسلاح</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:30px">
+      <h3 class="section-title">أساليب السيطرة السادية</h3>
+      <div class="grid-3">
+        <div>
+          <h4>التلاعب النفسي</h4>
+          <p>تستخدم OPHELIA فهمها العميق لعلم النفس للتلاعب بمشاعر الآخرين وإرباكهم.</p>
+        </div>
+        <div>
+          <h4>الإذلال العلني</h4>
+          <p>تستمتع بإذلال منافسيها وزملائها في الأماكن العامة لتعزيز سيطرتها.</p>
+        </div>
+        <div>
+          <h4>التهديد المقنع</h4>
+          <p>تتلاعب بالآخرين من خلال تلميحات خفية حول عواقب عصيان أوامرها.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    © تصميم صفحة شخصية — الملكة OPHELIA
+  </footer>
+
+  <!-- Modal للصور والفيديو -->
+  <div class="modal" id="mediaModal">
+    <span class="close-modal" onclick="closeModal()">&times;</span>
+    <div class="modal-content">
+      <img id="modalImage" src="" alt="">
+      <video id="modalVideo" controls style="display:none">
+        <source src="" type="video/mp4">
+        متصفحك لا يدعم تشغيل الفيديو.
+      </video>
+    </div>
+  </div>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle('dark-theme');
+      const button = document.querySelector('.theme-toggle');
+      if (document.body.classList.contains('dark-theme')) {
+        button.textContent = 'تبديل الوضع النهاري';
+      } else {
+        button.textContent = 'تبديل الوضع الليلي';
+      }
+    }
+    
+    // التنقل بين الأقسام
+    document.addEventListener('DOMContentLoaded', function() {
+      const tabs = document.querySelectorAll('.nav-tab');
+      const tabContents = document.querySelectorAll('.tab-content');
+      
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const tabId = tab.getAttribute('data-tab');
+          
+          // إزالة النشاط من جميع الأزرار والمحتويات
+          tabs.forEach(t => t.classList.remove('active'));
+          tabContents.forEach(content => content.classList.remove('active'));
+          
+          // إضافة النشاط للزر والمحتوى المحدد
+          tab.classList.add('active');
+          document.getElementById(tabId).classList.add('active');
+        });
+      });
+      
+      // إضافة تأثيرات تفاعلية للصور
+      const images = document.querySelectorAll('.gallery img, .video-item');
+      const modal = document.getElementById('mediaModal');
+      const modalImage = document.getElementById('modalImage');
+      const modalVideo = document.getElementById('modalVideo');
+      
+      images.forEach(item => {
+        item.addEventListener('click', function() {
+          if (this.tagName === 'IMG') {
+            modalImage.src = this.src;
+            modalImage.style.display = 'block';
+            modalVideo.style.display = 'none';
+          } else {
+            // هذا عنصر فيديو
+            modalVideo.src = this.getAttribute('data-video') || '';
+            modalVideo.style.display = 'block';
+            modalImage.style.display = 'none';
+          }
+          modal.style.display = 'flex';
+        });
+      });
+      
+      // تشغيل الموسيقى
+      const playlistItems = document.querySelectorAll('.playlist-item');
+      playlistItems.forEach(item => {
+        item.addEventListener('click', function() {
+          playlistItems.forEach(i => i.classList.remove('active'));
+          this.classList.add('active');
+          // هنا يمكن إضافة كود لتشغيل الموسيقى الفعلي
+        });
+      });
+    });
+    
+    function closeModal() {
+      document.getElementById('mediaModal').style.display = 'none';
+      const modalVideo = document.getElementById('modalVideo');
+      modalVideo.pause();
+    }
+    
+    // إغلاق المودال عند النقر خارج المحتوى
+    window.addEventListener('click', function(event) {
+      const modal = document.getElementById('mediaModal');
+      if (event.target === modal) {
+        closeModal();
+      }
+    });
+  </script>
+</body>
+</html>
